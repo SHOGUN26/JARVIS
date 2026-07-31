@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Détails du document - Jarvis</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 min-h-screen">
+
+  <nav class="bg-white border-b border-gray-200 px-6 py-3 flex items-center gap-2 font-bold text-gray-900">
+    <div class="w-7 h-7 rounded-lg bg-indigo-600 flex items-center justify-center text-white text-sm">
+      J
+    </div>
+    Jarvis
+  </nav>
+
+
+  <div class="max-w-3xl mx-auto mt-6 p-6">
+
+    <a href="/html/dashboard.html" class="text-indigo-600 hover:underline text-sm">
+      ← Retour au tableau de bord
+    </a>
+
+
+    <p class="text-xs text-gray-400 uppercase mt-4">
+      Document actuel
+    </p>
+
+    <h1 id="titreDocument" class="text-xl font-bold mb-4"></h1>
+
+
+    <div class="flex flex-wrap gap-2 mb-6">
+
+      <button id="btnResume" 
+        class="bg-indigo-600 text-white text-sm px-4 py-2 rounded-lg hover:bg-indigo-700">
+        Générer le résumé
+      </button>
+
+
+      <button id="btnFiche" 
+        class="bg-purple-600 text-white text-sm px-4 py-2 rounded-lg hover:bg-purple-700">
+        Générer la fiche
+      </button>
+
+
+      <button id="btnSupprimer" 
+        class="bg-red-50 text-red-600 text-sm px-4 py-2 rounded-lg hover:bg-red-100 ml-auto">
+        Supprimer
+      </button>
+
+    </div>
+
+
+    <p id="chargementMessage" class="text-sm text-gray-500 mb-4"></p>
+
+
+    <!-- Résumé et fiche de révision -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+      <div class="bg-white p-4 rounded-xl border border-gray-200">
+
+        <div class="flex items-center justify-between mb-3">
+
+          <div class="flex items-center gap-2">
+
+            <div class="w-6 h-6 rounded bg-indigo-100 flex items-center justify-center text-indigo-600 text-xs">
+              📄
+            </div>
+
+            <h2 class="font-semibold text-sm text-gray-900">
+              Résumé
+            </h2>
+
+          </div>
+
+
+          <span id="badgeResume" 
+            class="hidden text-xs bg-indigo-50 text-indigo-600 px-2 py-0.5 rounded-full">
+            IA générée
+          </span>
+
+        </div>
+
+
+        <p id="contenuResume" class="text-sm text-gray-600 whitespace-pre-line">
+          Aucun résumé généré pour l'instant.
+        </p>
+
+
+        <p id="noteResume" 
+          class="hidden flex items-start gap-1 text-xs text-gray-400 mt-3 italic">
+          ⓘ Ce résumé a été optimisé pour une lecture rapide avant examen.
+        </p>
+
+      </div>
+
+
+
+      <div class="bg-white p-4 rounded-xl border border-gray-200">
+
+        <div class="flex items-center justify-between mb-3">
+
+          <div class="flex items-center gap-2">
+
+            <div class="w-6 h-6 rounded bg-purple-100 flex items-center justify-center text-purple-600 text-xs">
+              📝
+            </div>
+
+            <h2 class="font-semibold text-sm text-gray-900">
+              Fiche de révision
+            </h2>
+
+          </div>
+
+
+          <span id="badgeFiche" 
+            class="hidden text-xs bg-purple-50 text-purple-600 px-2 py-0.5 rounded-full">
+            IA générée
+          </span>
+
+        </div>
+
+
+        <p id="contenuFiche" class="text-sm text-gray-600 whitespace-pre-line">
+          Aucune fiche générée pour l'instant.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <script src="/js/document.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tableau de bord - Jarvis</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+  <nav class="bg-white border-b border-gray-200 px-6 py-3 flex items-center justify-between relative">
+    <div class="flex items-center gap-2 font-bold text-gray-900">
+      <div class="w-7 h-7 rounded-lg bg-indigo-600 flex items-center justify-center text-white text-sm">J</div>
+      Jarvis
+    </div>
+
+    <button id="btnBadge" class="w-9 h-9 rounded-full bg-indigo-600 text-white text-sm font-medium flex items-center justify-center">
+      ..
+    </button>
+
+    <div id="menuProfil" class="hidden absolute right-6 top-14 bg-white border border-gray-200 rounded-lg shadow-lg w-48 py-1 z-10">
+      <p id="menuNom" class="px-4 py-2 text-sm font-medium text-gray-900 border-b border-gray-100"></p>
+      <a href="/html/profil.html" class="block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50">Modifier le profil</a>
+      <button id="btnDeconnexion" class="w-full text-left px-4 py-2 text-sm text-red-600 hover:bg-gray-50">Déconnexion</button>
+    </div>
+  </nav>
+
+  <div class="max-w-3xl mx-auto mt-8 p-6">
+    <h1 class="text-xl font-bold mb-1">Mes documents</h1>
+    <p id="sousTitre" class="text-sm text-gray-500 mb-6"></p>
+
+    <form id="uploadForm" class="bg-white border border-gray-200 rounded-xl p-6 mb-8 flex flex-col items-center text-center">
+      <div class="w-10 h-10 rounded-full bg-indigo-50 flex items-center justify-center text-indigo-600 mb-2">↑</div>
+      <p class="text-sm text-gray-500 mb-3">Glissez-déposez vos fichiers ici<br>(PDF, Word ou TXT)</p>
+      <input type="file" id="fichier" accept=".pdf,.doc,.docx,.txt" required
+             class="text-sm mb-3">
+      <button type="submit"
+              class="bg-indigo-600 text-white text-sm px-5 py-2 rounded-lg hover:bg-indigo-700">
+        Uploader
+      </button>
+    </form>
+
+    <p id="uploadMessage" class="text-sm mb-4"></p>
+
+    <div id="listeDocuments" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+  </div>
+
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>
